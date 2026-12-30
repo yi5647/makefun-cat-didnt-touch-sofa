@@ -117,7 +117,7 @@ def main() -> None:
     draw_paw_trail(d)
     draw_cat(d)
     os.makedirs("/output", exist_ok=True)
-    img.save("/output/entry.png")
+    img.save("/output/entry.png", optimize=True)
     print("wrote /output/entry.png (1024x1024)")
 
 
